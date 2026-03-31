@@ -1,0 +1,11 @@
+@use '../mixins/mixins' as respond;
+@use '../tokens/breakpoints' as bp;
+
+.o-container {
+  width: 100%;
+  max-width: calc(var(--container-width) + (var(--container-padding) * 2));
+  padding-inline: var(--container-padding);
+  margin-inline: auto;
+  display: flex;
+  margin: 0 auto;
+}

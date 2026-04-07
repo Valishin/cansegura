@@ -42,6 +42,20 @@
               mejorando y continuar este viaje durante muchos años más.
             </p>
           </div>
+          <div class="c-image-text__wrapper-icons">
+             <div class="c-image-text__wrapper-icon">
+                <div class="c-image-text__icon-title o-font-display-3">70+</div>
+                <div class="c-image-text__icon-subtitle">Años de historia</div>
+             </div>
+             <div class="c-image-text__wrapper-icon">
+                <div class="c-image-text__icon-title o-font-display-3">20</div>
+                <div class="c-image-text__icon-subtitle">Habitaciones</div>
+             </div>
+             <div class="c-image-text__wrapper-icon">
+                <div class="c-image-text__icon-title o-font-display-3">5</div>
+                <div class="c-image-text__icon-subtitle">Calificación</div>
+             </div>
+          </div>
         </div>
       </div>
     </div>
@@ -112,6 +126,24 @@
       margin-right: auto;
       bottom: -10px;
     }
+  }
+  &__wrapper-icons {
+    display: flex;
+    margin-top: 2rem;
+    justify-content: center;
+  }
+  &__wrapper-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-right: 2rem;
+  }
+  &__icon-title {
+    color: var(--color-primary);
+  }
+  &__icon-subtitle {
+    color: var(--color-secondary);
+    text-transform: uppercase;
   }
 }
 </style>
